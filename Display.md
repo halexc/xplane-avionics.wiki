@@ -5,9 +5,11 @@ Before creating a Display object, you have to determine the bounds on the panel 
 
 Now, [DisplayElement](https://github.com/halexc/xplane-avionics/wiki/DisplayElement) objects may be added, which the Display object will automatically handle. Remember that the order in which the [DisplayElement](https://github.com/halexc/xplane-avionics/wiki/DisplayElement) objects are added is relevant to the order in which they will be drawn: The last object added will also be drawn after all other elements, potentially covering them.
 
-In the plugin's draw callback, use this code to draw an array of `Display` objects:
+In the plugin's draw callback, use this code to draw an array of `Display` objects during the xplm_Phase_Gauges phase:
 ``` c++
 // Set up projection and modelview matrices:
+XPLMSetGraphicsState(0, 1, 0, 0, 1, 0, 0);
+
 glMatrixMode(GL_PROJECTION);
 glPushMatrix();
 glLoadIdentity();
