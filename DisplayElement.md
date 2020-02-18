@@ -24,4 +24,4 @@ if (!init) {
 ### virtual void update()
 Same as for DisplayElement.
 ### void setBounds(int x, int y, int width, int height)
-Same as for DisplayElement.
+Same as for DisplayElement. Sets `init` to `false`, meaning that when the texture is drawn, the framebuffer object is recreated.
