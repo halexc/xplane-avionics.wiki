@@ -42,7 +42,7 @@ Default constructor. Bounds and resolution still have to be set before drawing.
 ### Display(float x, float y, float width, float height)
 Constructor. The position `(x, y)` denotes the lower left corner texture position on the panel texture, bound to the interval [0,1] in both directions. The other corners are given by `width` and `height.` The texture resolution of the display is set to `width * 2048` by `height * 2048` by default. Note that this only influences the resolution of the texture bound to the Display object's framebuffer object, not the actual panel resolution which xPlane uses.
 ### Display(float x, float y, float width, float height, int pixelsX, int pixelsY)
-Constructor. Works just as Display(float x, float y, float width, float height), with the exception that the texture resolution is set manually using `pixelsX`and `pixelsY.` Note that this only influences the resolution of the texture bound to the Display object's framebuffer object, not the actual panel resolution which xPlane uses.
+Constructor. Works just as `Display(float x, float y, float width, float height)`, with the exception that the texture resolution is set manually using `pixelsX`and `pixelsY.` Note that this only influences the resolution of the texture bound to the Display object's framebuffer object, not the actual panel resolution which xPlane uses.
 ### void setBounds(float x, float y, float width, float height)
 Manually sets the bounds of the Display object on the panel texture. Bounds should be within `0..1` in both directions. This function does NOT modify the resolution.
 ### void setResolution(int pixelsX, int pixelsY)
