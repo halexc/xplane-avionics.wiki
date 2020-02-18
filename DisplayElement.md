@@ -1,2 +1,9 @@
 # [DisplayElement](https://github.com/halexc/xplane-avionics/blob/master/DisplayElement.h)
 This abstract/virtual class is the base class for all objects that are to be added to displays. It defines the most basic values and methods every DisplayElement needs to be drawn and updated by a [Display](https://github.com/halexc/xplane-avionics/wiki/Display) object. The bounds of a DisplayElement should be between `0` and the `x` or `y` resolution of the display respectively. Note that the bounds of the standard DisplayElement are only soft boundaries, meaning that the `draw()` function may draw exceeding the bounds. If this behavior is undesired, consider using [DisplayElementFBO](https://github.com/halexc/xplane-avionics/blob/master/DisplayElementFBO.h) instead. However, all DisplayElements defined here except for the simple text classes do not exceed their bounds when operated as intended.
+## Documentation
+### virtual void draw()
+Any class inheriting from `DisplayElement` needs to have a draw function implemented. This function is called whenever the draw function of the [Display](https://github.com/halexc/xplane-avionics/wiki/Display) object to which this element is attached to is called.
+### virtual void draw()
+Any class inheriting from `DisplayElement` needs to have an update function implemented. This function is called whenever the update function of the [Display](https://github.com/halexc/xplane-avionics/wiki/Display) object to which this element is attached to is called.
+### void setBounds(int x, int y, int width, int height)
+This function sets the bounds of a `DisplayElement` by setting its coordinates and dimensions. The coordinates should be between 0 and the x and y resolution, respectively, of a display. Most DisplayElements use these to determine the position and size of the element.
