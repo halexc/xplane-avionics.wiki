@@ -30,8 +30,12 @@ glPopMatrix();
 glMatrixMode(GL_MODELVIEW);
 glPopMatrix();
 ```
-Do the same for your update loop.
-
+In your update loop, call the update function of each `Display`:
+``` c++
+for (Display * d : displays) {
+	d->update();
+}
+```
 ## Documentation
 ### Display()
 Default constructor. Bounds and resolution still have to be set before drawing.
