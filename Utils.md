@@ -161,3 +161,52 @@ Return value:
 This function calculates the great circle distance from `(lat1, lon1)` to `(lat2, lon2)` on a globe with radius `r.`
 
 ## Predefined Colors
+The Utils file does also contain various float arrays that can be used
+### static float COLOR_RED_BRIGHT[3]
+Bright red color: R=1, G=0, B=0
+### static float COLOR_RED[3]
+Red color: R=0.75, G=0, B=0
+### static float COLOR_RED_DARK[3]
+Dark red color: R=0.5625, G=0, B=0
+### static float COLOR_GREEN_BRIGHT[3]
+Bright green color: R=0, G=1, B=0
+### static float COLOR_GREEN[3]
+Green color: R=0, G=0.6875, B=0
+### static float COLOR_GREEN_DARK[3]
+Dark green color: R=0, G=0.375, B=0
+### static float COLOR_BLUE_BRIGHT[3]
+Bright blue color: R=0, G= 0.625, B=1
+### static float COLOR_BLUE[3]
+Blue color: R=0, G=0, B=1
+### static float COLOR_BLUE_DARK[3]
+Dark blue color: R=0, G=0, B=0.5
+### static float COLOR_YELLOW[3]
+Yellow color: R=1, G=0.9375, B=0
+### static float COLOR_YELLOW_DARK[3]
+Dark yellow color: R=0.9375, G=0.75, B=0
+### static float COLOR_ORANGE[3]
+Orange color: R=1, G= 0.625, B=0
+### static float COLOR_BROWN[3]
+Brown color: R=0.5, G=0.25, B=0
+### static float COLOR_BROWN_DARK[3]
+Dark brown color: R=0.25, G=0.125, B=0
+### static float COLOR_TURQUOISE_BRIGHT[3]
+Bright turquoise color: R=0, G=1, B=1
+### static float COLOR_TURQUOISE[3]
+Turquoise color: R=0, G=0.8125, B=0.8125
+### static float COLOR_TEAL[3]
+Teal color: R=0, G=0.5, B=0.5
+### static float COLOR_FUCHSIA[3]
+Fuchsia color: R=1, G=0, B=1
+### static float COLOR_PURPLE[3]
+Purple color: R=0.6875, G=0, B=0.6875
+### static float COLOR_WHITE[3]
+White color: R=1, G=1, B=1
+### static float COLOR_GRAY_LIGHT[3]
+Light gray color: R=0.75, G=0.75, B=0.75
+### static float COLOR_GRAY[3]
+Gray color: R=0.5, G=0.5, B=0.5
+### static float COLOR_GRAY_DARK[3]
+Dark gray color: R=0.25, G=0.25, B=0.25
+### static float COLOR_BLACK[3]
+Black color: R=0, G=0, B=0
