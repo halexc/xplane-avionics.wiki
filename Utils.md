@@ -1,5 +1,5 @@
 # [Utils](https://github.com/halexc/xplane-avionics/blob/master/Utils.h)
-This is a collection of useful static functions and values to use at many points. For example, Utils contains functions to initialize framebuffer objects, load and render TrueType fonts, load PNGs into OpenGL textures, draw basic shapes, and some math that might be useful in x Plane plugin development. Additionally, a whole range of RGB-Colors are defined for easy use.
+This is a collection of useful static functions and values to use at many points. For example, Utils contains functions to initialize [framebuffer objects](https://github.com/halexc/xplane-avionics/wiki/Utils#framebuffer-utility-functions), load and render TrueType [fonts](https://github.com/halexc/xplane-avionics/wiki/Utils#font-utility-functions), [load PNGs](https://github.com/halexc/xplane-avionics/wiki/Utils#texture-utility-functions) into OpenGL textures, [draw basic shapes](https://github.com/halexc/xplane-avionics/wiki/Utils#drawing-utility-functions), and some [math](https://github.com/halexc/xplane-avionics/wiki/Utils#math-utility-functions) that might be useful in x Plane plugin development. Additionally, a whole range of [RGB-Colors](https://github.com/halexc/xplane-avionics/wiki/Utils#predefined-colors) are defined for easy use.
 
 ## Framebuffer Utility Functions
 These functions help with handling framebuffer objects.
@@ -159,3 +159,5 @@ Return value:
 * float: Great circle distance
 
 This function calculates the great circle distance from `(lat1, lon1)` to `(lat2, lon2)` on a globe with radius `r.`
+
+## Predefined Colors
