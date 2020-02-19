@@ -47,7 +47,7 @@ Constructor. Works just as `Display(float x, float y, float width, float height)
 Manually sets the bounds of the Display object on the panel texture. Bounds should be within `0..1` in both directions. This function does NOT modify the resolution.
 ### void setResolution(int pixelsX, int pixelsY)
 Manually sets the resolution of the framebuffer texture. This also leads to the framebuffer object being recreated during the next draw callback. Note that this only influences the resolution of the texture bound to the Display object's framebuffer object, not the actual panel resolution which xPlane uses.
-### void addElement(DisplayElement* de)
+### void addElement([DisplayElement](https://github.com/halexc/xplane-avionics/wiki/DisplayElement)* de)
 Adds a DisplayElement to the Display object. During `draw()` and `update()` callbacks, the corresponding function of each element is called.
 ### void draw()
 Draws the Display. Resets the texture and redraws every element onto the canvas.
