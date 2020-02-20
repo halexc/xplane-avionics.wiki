@@ -18,6 +18,8 @@ This function sets the bounds of a `DisplayElement` by setting its coordinates a
 # [DisplayElementFBO](https://github.com/halexc/xplane-avionics/blob/master/DisplayElementFBO.h)
 As mentioned, it sometimes is advantageous to use a framebuffer object to draw to before rendering to the [Display](https://github.com/halexc/xplane-avionics/wiki/Display). Potential scenarios where this is very useful are when complex elements that do not change in each frame need to be drawn or the drawn element is supposed to be constrained within the bounds.
 
+## Documentation
+
 ### void draw()
 Contrary to the 'regular' DisplayElement, the DisplayElementFBO class already has a defined draw function which simply draws the corresponding texture bound to the framebuffer object at the position specified. The actual rendering of the element is instead done in the `drawTex()` function.
 
@@ -32,8 +34,13 @@ if (!init) {
 }
 ```
 
-### virtual void update()
-Same as for DisplayElement.
-
 ### void setBounds(int x, int y, int width, int height)
-Same as for DisplayElement. Sets `init` to `false`, meaning that when the texture is drawn, the framebuffer object is recreated.
+This function sets the bounds of a `DisplayElementFBO` by setting its coordinates and dimensions. The coordinates should be between 0 and the x and y resolution, respectively, of a display. Sets `init = false`, meaning that before the texture is drawn, the framebuffer object is newly generated.
+
+## Inherited from [DisplayElement](https://github.com/halexc/xplane-avionics/wiki/DisplayElement)
+
+### void update()
+Any `DisplayElement` can have a customly implemented update function. This function is called whenever the update function of the [Display](https://github.com/halexc/xplane-avionics/wiki/Display) or [Container](https://github.com/halexc/xplane-avionics/wiki/Container) object to which this element is attached to is called. The custom update function can be assigned via `setUpdateFunction(...).`
+
+### void setUpdateFunction(void(*f)());
+This function assigns an action to do during the update process. Pass a parameter-less function pointer with a void return type. 
