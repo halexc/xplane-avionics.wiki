@@ -2,7 +2,7 @@
 Welcome to the xplane-avionics wiki! Please notice that this plugin has currently only been tested with x-Plane 11.30+ on Windows, meaning that if you use Mac OS or Linux, do not expect this to work without modifications. If you successfully tested this on Mac OS or Linux, please contact me so that this project can be updated.
 
 ##  Scope
-This x-Plane avionics project aims to simplify the development process of C++ cockpit UI plugins in x-Plane 11. Example use cases for this are advanced avionics systems, found on modern airliners such as the Airbus A220 (check out [main.cpp](https://github.com/halexc/xplane-avionics/blob/master/main.cpp)) and A350, or the Boeing 787 and the new 777X. 
+This x-Plane avionics project aims to simplify the development process of C++ cockpit UI plugins in x-Plane 11. Example use cases for this are advanced avionics systems, found on modern airliners such as the Airbus A220 (my demo project, check out [main.cpp](https://github.com/halexc/xplane-avionics/blob/master/main.cpp)) and A350, or the Boeing 787 and the new 777X. 
 
 ## Getting Started
 To implement the avionics project into your plugin, add the files to your own plugin. Then, set up some [Displays](https://github.com/halexc/xplane-avionics/wiki/Display) at the correct positions in the panel texture (note that currently, only non-rotated rectangles are supported, so be sure to map your panel space correctly!). Add the desired elements to displays and apply the update and draw functions to the displays at the correct timings. This commented
