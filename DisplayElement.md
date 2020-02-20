@@ -9,7 +9,7 @@ Any class inheriting from `DisplayElement` needs to have a draw function impleme
 ### void update()
 Any `DisplayElement` can have a customly implemented update function. This function is called whenever the update function of the [Display](https://github.com/halexc/xplane-avionics/wiki/Display) or [Container](https://github.com/halexc/xplane-avionics/wiki/Container) object to which this element is attached to is called. The custom update function can be assigned via `setUpdateFunction(...).`
 
-### void setUpdateFunction(void(*f)());
+### void setUpdateFunction(void(*f)())
 This function assigns an action to do during the update process. Pass a parameter-less function pointer with a void return type. 
 
 ### void setBounds(int x, int y, int width, int height)
@@ -42,5 +42,5 @@ This function sets the bounds of a `DisplayElementFBO` by setting its coordinate
 ### void update()
 Any `DisplayElement` can have a customly implemented update function. This function is called whenever the update function of the [Display](https://github.com/halexc/xplane-avionics/wiki/Display) or [Container](https://github.com/halexc/xplane-avionics/wiki/Container) object to which this element is attached to is called. The custom update function can be assigned via `setUpdateFunction(...).`
 
-### void setUpdateFunction(void(*f)());
+### void setUpdateFunction(void(*f)())
 This function assigns an action to do during the update process. Pass a parameter-less function pointer with a void return type. 
