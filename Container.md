@@ -6,10 +6,10 @@ Sometimes, it is desired to group certain elements to collectively control them.
 Default constructor. Before drawing a container object, set the bounds accordingly.
 
 ### void drawTex()
-Renders the texture.
+Renders the texture by drawing all contained elements. Any `DisplayElementFBO` objects have their `drawTex()` function called first.
 
 ### void update()
-Updates all elements in this container.
+Additionally to calling the containers own update function, also all elements in this container are updated.
 
 ### void addElement([DisplayElement](https://github.com/halexc/xplane-avionics/wiki/DisplayElement) * element)
 Adds a DisplayElement to the Container object. During draw() and update() callbacks, the corresponding function of each element is called.
